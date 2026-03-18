@@ -5,7 +5,6 @@ namespace _8_queens;
 public class Board
 {
     public string[][] Board_ { get; private set; }
-
     public Board(int dimentions)
     {   
         Board_ = CreateBoard(dimentions);
@@ -114,7 +113,6 @@ public class Board
                 Board_[i][j] = "-";
             }
         }
-
         return Board_;
     }
     private string[][] MakeCopy()
@@ -131,6 +129,3 @@ public class Board
         return copy;
     }
 }
-
-
-
