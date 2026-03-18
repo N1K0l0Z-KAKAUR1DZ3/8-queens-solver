@@ -3,14 +3,9 @@ namespace _8_queens;
 public static class SolutionGenerator
 {
     private static Board boardObject;
-
-
     private static  int Counter { get; set; }
     private static int ColumnIndex { get; set; }
     private static bool OutOfSolutions { get; set; }
-
-
-
     private static bool NoSolutionsLeft()
     {
         for (int i = 0; i < boardObject.Board_.Length; i++)
@@ -37,7 +32,7 @@ public static class SolutionGenerator
             Console.WriteLine();
             return;
         }
-
+        
         for (int i = 0; i < boardObject.Board_.GetLength(0); i++)
         {
             if (boardObject.Board_[ColumnIndex][i] == "-")
@@ -48,15 +43,12 @@ public static class SolutionGenerator
             }
         }
 
-
-
         if (ColumnIndex == 0)
         {
             OutOfSolutions = true;
             return;
         }
-
-
+        
         for (int i = 0; i < boardObject.Board_.Length; i++)
         {
             if (boardObject.Board_[ColumnIndex - 1][i] == "8")
@@ -79,6 +71,4 @@ public static class SolutionGenerator
             CheckRow();
         }
     }
-
 }
-
